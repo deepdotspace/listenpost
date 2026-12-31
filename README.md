@@ -3,8 +3,10 @@
 > An open-source alternative to [Octolens](https://octolens.com) — AI keyword
 > monitoring for buying intent, built with the
 > [DeepSpace SDK](https://www.npmjs.com/package/deepspace). MIT licensed.
->
-> **Live:** https://listenpost.app.space
+
+> **Status:** the live app at `listenpost.app.space` was taken down on 2026-12-31 because it is no
+> longer used. The code stays here for reference. To run it again, deploy it
+> under a new name with a new app ID.
 
 You give it keywords (your brand, features, competitors, pain points). It
 crawls 9 web sources, AI-scores every mention for relevance, sentiment, and
